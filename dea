@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر الفخامة | فخامة التراث</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #c0392b; /* أحمر ملكي */
+            --gold: #d4af37;
+            --dark: #1a1a1a;
+            --gray: #f4f4f4;
+        }
+
+        body { font-family: 'Cairo', sans-serif; margin: 0; background-color: #fff; color: #333; }
+
+        /* 1. شريط الإعلان */
+        .top-bar { background: var(--dark); color: white; text-align: center; padding: 8px; font-size: 13px; font-weight: bold; }
+
+        /* 2. الهيدر الاحترافي */
+        header { background: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 26px; font-weight: bold; color: var(--dark); display: flex; align-items: center; gap: 10px; }
+        .logo i { color: var(--gold); }
+        .nav-icons { display: flex; gap: 20px; font-size: 20px; }
+        .nav-icons i { cursor: pointer; transition: 0.3s; }
+        .nav-icons i:hover { color: var(--primary); }
+
+        /* 3. البنر الرئيسي الكبير (Hero) */
+        .main-hero { 
+            height: 500px; 
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1350&q=80'); 
+            background-size: cover; background-position: center;
